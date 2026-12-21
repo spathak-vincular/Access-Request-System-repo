@@ -1,0 +1,14 @@
+{
+ "doctype": "Desktop Icon",
+ "name": "Access Request System",
+ "label": "Access Request System",
+ "app": "access_request_system",
+ "icon_type": "App",
+ "link_type": "External",
+ "link": "/app/access-dashboard",
+ "logo_url": "/assets/access_request_system/images/access-request.svg",
+ "standard": 1,
+ "hidden": 0,
+ "idx": 0,
+ "roles": []
+}

@@ -256,3 +256,18 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+add_to_apps_screen = [
+	{
+		"name": "access_request_system",
+		"logo": "/assets/access_request_system/images/access-request.svg",
+		"title": "Access Request System",
+		"route": "/app/access-dashboard",
+		"has_permission": "access_request_system.access_request_system.page.access_dashboard.access_dashboard.has_app_permission",
+	}
+]
+
+
+# Create assignment metadata after standard DocTypes have been synced.
+after_install = "access_request_system.setup.assignment.setup_assignment_fields"
+after_migrate = "access_request_system.setup.assignment.setup_assignment_fields"

@@ -1,0 +1,336 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-10-24 10:58:54.200985",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_lcsy",
+  "request_details_column",
+  "amended_from",
+  "request_type",
+  "priority",
+  "effective_date",
+  "access_valid_upto",
+  "created_by",
+  "requested_on",
+  "last_reminder_sent",
+  "employee_profile_column",
+  "employee_name",
+  "personal_email",
+  "contact_no",
+  "employee_id",
+  "require_email_configuration",
+  "configured_email",
+  "designation",
+  "department",
+  "sub_function",
+  "section_break_kvoq",
+  "access_permissions",
+  "role_access_guide",
+  "remarks",
+  "approvals_section",
+  "function_lead_approver",
+  "function_head_approver",
+  "it_approver",
+  "section_break_kmoy",
+  "rejection_log",
+  "provisioned_systems_record_tab",
+  "it_provisioning_details",
+  "workflow_state"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_lcsy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "request_details_column",
+   "fieldtype": "Column Break",
+   "label": "Request Details"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Access Request",
+   "read_only": 1
+  },
+  {
+   "fieldname": "request_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Request Type",
+   "options": "\nJoiner\nLeaver",
+   "reqd": 1
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Priority",
+   "options": "\nHigh\nMedium\nLow",
+   "reqd": 1
+  },
+  {
+   "description": "Date from which access is required.",
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "access_valid_upto",
+   "fieldtype": "Date",
+   "label": "Access Valid Upto"
+  },
+  {
+   "default": "__user",
+   "fieldname": "created_by",
+   "fieldtype": "Link",
+   "label": "Requested By",
+   "options": "User"
+  },
+  {
+   "default": "Today",
+   "fieldname": "requested_on",
+   "fieldtype": "Date",
+   "label": "Requested On"
+  },
+  {
+   "fieldname": "last_reminder_sent",
+   "fieldtype": "Datetime",
+   "label": "Last Reminder Sent",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_profile_column",
+   "fieldtype": "Column Break",
+   "label": "Employee Profile"
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "personal_email",
+   "fieldtype": "Data",
+   "label": "Personal Email",
+   "options": "Email",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact_no",
+   "fieldtype": "Phone",
+   "label": "Contact No.",
+   "reqd": 1
+  },
+  {
+   "fieldname": "employee_id",
+   "fieldtype": "Data",
+   "label": "Employee ID"
+  },
+  {
+   "default": "0",
+   "fieldname": "require_email_configuration",
+   "fieldtype": "Check",
+   "label": "Require Email Configuration?"
+  },
+  {
+   "fieldname": "configured_email",
+   "fieldtype": "Data",
+   "label": "Configured Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Link",
+   "label": "Designation",
+   "options": "Designation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sub_function",
+   "fieldtype": "Link",
+   "label": "Sub Function",
+   "options": "Sub Function"
+  },
+  {
+   "fieldname": "section_break_kvoq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "access_permissions",
+   "fieldtype": "Table",
+   "label": "Business Applications",
+   "options": "Access Permissions"
+  },
+  {
+   "fieldname": "role_access_guide",
+   "fieldtype": "Text",
+   "label": "Role Access Guide",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "approvals_section",
+   "fieldtype": "Section Break",
+   "label": "Approvals"
+  },
+  {
+   "fieldname": "function_lead_approver",
+   "fieldtype": "Link",
+   "label": "Function Lead Approver",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "function_head_approver",
+   "fieldtype": "Link",
+   "label": "Function Head Approver",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "it_approver",
+   "fieldtype": "Link",
+   "label": "IT Approver",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_kmoy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "rejection_log",
+   "fieldtype": "Table",
+   "label": "Rejection Log",
+   "options": "AR_Rejection log"
+  },
+  {
+   "fieldname": "provisioned_systems_record_tab",
+   "fieldtype": "Tab Break",
+   "label": "Provisioned Applications Record"
+  },
+  {
+   "fieldname": "it_provisioning_details",
+   "fieldtype": "Table",
+   "label": "Access to Business Applications",
+   "options": "Business Applications Access"
+  },
+  {
+   "fieldname": "workflow_state",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Workflow State",
+   "no_copy": 1,
+   "options": "Workflow State",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-10-24 10:58:54.200985",
+ "modified_by": "Administrator",
+ "module": "Access Request System",
+ "name": "Access Request",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Application Access Requestor",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Functional Lead",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Functional Head",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "IT Reviewer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "IT Configurator",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,22 @@
+{
+ "doctype": "DocType",
+ "name": "Access Request ToDo State",
+ "module": "Access Request System",
+ "istable": 1,
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "to_stage"
+ ],
+ "fields": [
+  {
+   "fieldname": "to_stage",
+   "fieldtype": "Link",
+   "label": "To Stage",
+   "options": "Workflow State",
+   "in_list_view": 1,
+   "reqd": 1
+  }
+ ],
+ "permissions": []
+}

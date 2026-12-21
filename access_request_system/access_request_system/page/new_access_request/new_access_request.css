@@ -1,0 +1,24 @@
+.access-request-page { padding: 8px 0 32px; --ar-shadow: 0 8px 26px rgb(24 39 75 / 5%); }
+.access-request-page .ar-hero { padding: 36px; margin-bottom: 24px; border-radius: 14px; background: linear-gradient(115deg, #17294b, #294a84 65%, #4766ad); box-shadow: var(--ar-shadow); }
+.access-request-page .ar-hero > span, .access-request-page .ar-step { font-size: 11px; letter-spacing: 1.4px; font-weight: 700; color: #a6c0ff; }
+.access-request-page .ar-hero h2 { color: white; font-size: 30px; letter-spacing: -.7px; margin: 10px 0; }
+.access-request-page .ar-hero p { color: #cfdbef; max-width: 640px; margin: 0; line-height: 1.7; }
+.access-request-page .ar-content { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 22px; align-items: start; }
+.access-request-page .ar-card { min-width: 0; padding: 24px; border: 1px solid var(--border-color); border-radius: 14px; background: var(--fg-color); box-shadow: var(--ar-shadow); margin-bottom: 22px; }
+.access-request-page h3 { font-size: 16px; font-weight: 600; margin: 0 0 8px; }
+.access-request-page .ar-card > p { color: var(--text-muted); font-size: 12px; line-height: 1.7; }
+.access-request-page .ar-fields { margin-top: 22px; }
+.access-request-page .ar-fields .form-section { border: 0; padding: 0; }
+.access-request-page .ar-fields .section-body { margin: 0; }
+.access-request-page .ar-fields .form-column { padding: 0; }
+.access-request-page .ar-fields .form-column > form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; }
+.access-request-page .ar-fields [data-fieldtype="Table"], .access-request-page .ar-fields [data-fieldtype="Small Text"] { grid-column: 1 / -1; }
+.access-request-page .ar-guide .ar-step { color: #5475ef; display: block; margin-bottom: 14px; }
+.access-request-page .ar-guide ol { padding-left: 18px; color: var(--text-muted); font-size: 13px; line-height: 1.8; }
+.access-request-page .ar-guide li { padding-bottom: 14px; }
+.access-request-page .ar-guide a { display: inline-block; margin-top: 12px; font-size: 12px; }
+.access-request-page .ar-actions { display: flex; align-items: center; justify-content: flex-end; gap: 12px; padding: 18px 24px; background: var(--fg-color); border: 1px solid var(--border-color); border-radius: 14px; }
+.access-request-page .ar-status { margin-right: auto; color: var(--text-muted); font-size: 12px; }
+.access-request-page .ar-save { background: #5475ef; border-color: #5475ef; }
+@media (max-width: 1000px) { .access-request-page .ar-content { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .access-request-page .ar-hero, .access-request-page .ar-card { padding: 20px; } .access-request-page .ar-hero h2 { font-size: 25px; } .access-request-page .ar-fields .form-column > form { grid-template-columns: 1fr; } .access-request-page .ar-actions { flex-wrap: wrap; padding: 16px; } .access-request-page .ar-status { flex-basis: 100%; } }

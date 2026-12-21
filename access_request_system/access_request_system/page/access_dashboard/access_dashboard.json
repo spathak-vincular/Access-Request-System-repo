@@ -1,0 +1,28 @@
+{
+ "doctype": "Page",
+ "name": "access-dashboard",
+ "page_name": "access-dashboard",
+ "title": "Access Dashboard",
+ "module": "Access Request System",
+ "standard": "Yes",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Application Access Requestor"
+  },
+  {
+   "role": "Functional Lead"
+  },
+  {
+   "role": "Functional Head"
+  },
+  {
+   "role": "IT Reviewer"
+  },
+  {
+   "role": "IT Configurator"
+  }
+ ]
+}

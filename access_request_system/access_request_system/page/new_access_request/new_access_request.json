@@ -1,0 +1,28 @@
+{
+ "doctype": "Page",
+ "name": "new-access-request",
+ "page_name": "new-access-request",
+ "title": "New Access Request",
+ "module": "Access Request System",
+ "standard": "Yes",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Application Access Requestor"
+  },
+  {
+   "role": "Functional Lead"
+  },
+  {
+   "role": "Functional Head"
+  },
+  {
+   "role": "IT Reviewer"
+  },
+  {
+   "role": "IT Configurator"
+  }
+ ]
+}
